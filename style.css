@@ -1,0 +1,75 @@
+
+
+.title2 {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2em;
+  white-space: nowrap;
+  color: #d4af37;
+    margin-left: 20%;
+  margin-right: 20%;
+}
+
+.skillZone {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  white-space: nowrap;
+  color: #000000;
+
+  max-width: fit-content;
+  padding: 3%;
+  margin-left: 20%;
+  margin-right: 20%;
+  margin-top: 50px;
+}
+
+.container {
+  border-radius: 51px;
+  background: rgba(189,189,189,0.4);
+  max-width: fit-content;
+  padding: 3%;
+  margin-left: 300px;
+  margin-right: 300px;
+  margin-top: 50px;
+}
+.headerContainer {
+    position:fixed;
+    z-index: 300;
+    width: 100%;
+    padding: 2em; /*em is font size based which is important for the size of header */
+    background-color: #DC20E6;
+    top: 0;
+}
+
+.background {
+  background: #36184a;
+  border: 0px  solid #808080;
+}
+.description {
+    font-family: 'Courier New', Courier, monospace;
+    text-wrap-mode: wrap;
+    color: #ffffff;
+    
+}
+.project {
+    border-radius: 51px; /*This is bevel*/
+    /*background-color: #000000;*/
+}
+.projectTitle{
+  color:#d4af37;
+  font-size: 2em;
+  position:sticky;
+  top:0.5em;
+  left:0.5em;
+}
+.projectSourceIcon{
+
+}
+.projectStage{
+
+}
+.projectDate{
+
+}

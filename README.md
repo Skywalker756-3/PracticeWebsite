@@ -1,0 +1,2 @@
+#
+This is a website for a company that is worker cooperative business model, that is to say it's owned and self managed by it's workers. More specifically this is made for gig drivers in Toronto that are chronically underpaid and this serves as a platform to support their livelyhoods and dignity
